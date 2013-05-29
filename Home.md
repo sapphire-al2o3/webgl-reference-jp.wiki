@@ -16,6 +16,3 @@
 - [[レンダーバッファオブジェクト]]
 - [[フレームバッファオブジェクト]]
 - [[拡張機能]]
-
-[activeTexture](wiki/テクスチャオブジェクト/#activeTexture)
-[texParameter](wiki/テクスチャオブジェクト/#texparameter)
