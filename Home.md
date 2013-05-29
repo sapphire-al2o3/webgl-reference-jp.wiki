@@ -17,4 +17,4 @@
 - [[フレームバッファオブジェクト]]
 - [[拡張機能]]
 
-[activeTexture][actieveTexture]
+[activeTexture](テクスチャオブジェクト/#activeTexture)
