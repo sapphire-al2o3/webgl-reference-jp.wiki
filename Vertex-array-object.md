@@ -1,7 +1,7 @@
 頂点バッファの一連の設定を記憶するための機能。
 - [bindBuffer](バッファオブジェクト#bindBuffer)
-- [[enableVertexAttribArray]]
-- [[vertexAttribPointer]]
+- [enableVertexAttribArray](ユニフォームと頂点属性#enableVertexAttribArray)
+- [vertexAttribPointer](ユニフォームと頂点属性#vertexAttribPointer)
 
 ### bindVertexArrayOES
 VAOをバインドする。
