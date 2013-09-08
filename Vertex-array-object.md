@@ -11,7 +11,7 @@ VAOをバインドする。
 ```
 void bindVertexArrayOES(Object arrayObject)
 ```
-- `arrayObject`: バインドするVAOを指定する。
+- `arrayObject`: バインドするVAOを指定する。nullを指定した場合、デフォルトのVAOがバインドされる。
 
 ### createVertexArrayOES
 VAOを作成する。
