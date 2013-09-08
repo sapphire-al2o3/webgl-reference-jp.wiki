@@ -1,7 +1,9 @@
 頂点バッファの一連の設定を記憶し、レンダリング時の操作を簡潔にするための機能。
+
 - [bindBuffer](バッファオブジェクト#bindbuffer)
 - [enableVertexAttribArray](ユニフォームと頂点属性#enablevertexattribarray)
 - [vertexAttribPointer](ユニフォームと頂点属性#vertexattribpointer)
+
 VAOをバインドした後、上記のメソッドを呼び出す。レンダリング時には設定を記憶したVAOをバインドする。
 
 ### bindVertexArrayOES
