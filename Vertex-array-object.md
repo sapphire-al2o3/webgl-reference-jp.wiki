@@ -1,4 +1,4 @@
-頂点バッファの一連の設定を記憶し、レンダリング時の操作を簡潔にするための機能。
+頂点バッファの一連の設定を記憶し、レンダリング時の記述を簡潔にするための機能。
 
 - [bindBuffer](バッファオブジェクト#bindbuffer)
 - [enableVertexAttribArray](ユニフォームと頂点属性#enablevertexattribarray)
@@ -11,6 +11,7 @@ VAOをバインドする。
 ```
 void bindVertexArrayOES(Object arrayObject)
 ```
+- `arrayObject`: バインドするVAOを指定する。
 
 ### createVertexArrayOES
 VAOを作成する。
@@ -24,7 +25,7 @@ VAOを削除する。
 ```
 void deleteVertexArrayOES(Object arrayObject)
 ```
-- `arrayObject`
+- `arrayObject`: 削除するVAOを指定する。
 
 ### isVertexArrayOES
 VAOか判定する。
