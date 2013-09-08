@@ -30,5 +30,5 @@ void deleteVertexArrayOES(Object arrayObject)
 ### isVertexArrayOES
 VAOか判定する。
 ```
-void bool isVertexArrayOES(Object arrayObject)
+bool isVertexArrayOES(Object arrayObject)
 ```
