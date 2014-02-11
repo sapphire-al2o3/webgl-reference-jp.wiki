@@ -1,4 +1,4 @@
-頂点バッファの一連の設定を記憶し、レンダリング時の記述を簡潔にするための機能。
+頂点バッファの一連の設定を記憶し、レンダリング時の記述を簡潔にするための拡張機能。
 
 - [bindBuffer](バッファオブジェクト#bindbuffer)
 - [enableVertexAttribArray](ユニフォームと頂点属性#enablevertexattribarray)
