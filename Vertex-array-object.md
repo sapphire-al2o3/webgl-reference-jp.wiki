@@ -6,6 +6,9 @@
 
 VAOをバインドした後、上記のメソッドを呼び出す。レンダリング時には設定を記憶したVAOをバインドする。
 
+```javascript
+var ext = gl.getExtension("OES_vertex_array_object");
+```
 ### bindVertexArrayOES
 VAOをバインドする。
 ```
